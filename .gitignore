@@ -1,0 +1,16 @@
+
+# Large database and installer
+trials.db
+Git-*.exe
+
+# Large processed data batches
+data/processed/*batches/
+data/processed/*.json
+
+# Large exports
+data/exports/powerbi/sites.csv
+
+# Temporary files
+__pycache__/
+.ipynb_checkpoints/
+
