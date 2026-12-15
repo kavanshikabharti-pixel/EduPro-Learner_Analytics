@@ -19,8 +19,9 @@ div[data-testid="stDataFrame"] {border: 1px solid #A78BFA; border-radius: 12px;}
 st.title("EduPro Learner Analytics Dashboard")
 st.subheader("Learner Demographics and Course Enrollment Behavior Analysis")
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-DATA_FILE = PROJECT_ROOT / "data" / "EduPro_Master_Dataset.csv"
+PROJECT_ROOT = Path(__file__).resolve().parent
+DATA_FILE = PROJECT_ROOT / "EduPro_Public_Dataset.csv"
+
 
 @st.cache_data
 def load_data(file_path):
